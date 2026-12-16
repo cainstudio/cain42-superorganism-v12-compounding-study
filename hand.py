@@ -1,0 +1,11 @@
+"""HAND: the strongest library we could write by hand, after reading the step names in the development tasks. Same guide, same pricing."""
+P=range(0,10); N=range(-5,10)
+H=['(sort in)','(rev in)','(uniq in)','(dedup in)','(dup in)','(tail in)','(init in)','(sum in)','(prod in)','(len in)','(head in)','(last in)','(maxl in)','(minl in)','(list)',
+ '(build in (maxl in) j)'.replace('(maxl in)','a1'),'(build in (+ a1 1) (- j 1))','(list (= n 0))','(head (after (sortdesc in x) (= j 1)))','(head (after (sort in) (= j 1)))',
+ '(list (= n (sum in)))'.replace('(sum in)','0'),'(map in (* x x))','(len (filter in (% x 2)))','(filter in (% x 2))','(filter in (not (% x 2)))','(map in (and (< 1 x) (if (= x 2) 1 (if (= x 3) 1 (and (% x 2) (if (< x 9) 1 (% x 3)))))))']
+H+=[f'(map in (+ x {k}))' if k>=0 else f'(map in (- x {-k}))' for k in N if k]+[f'(map in (* x {k}))' for k in N if k not in(0,1)]+[f'(map in (% x {k}))' for k in P if k>1]+[f'(map in (= x {k}))' for k in P]+[f'(map in (not (< x {k})))' for k in P]+[f'(map in (not (% x {k})))' for k in P if k>1]
+H+=[f'(cat (list {k}) in (list))' for k in N]+[f'(cat (list) in (list {k}))' for k in N]+[f'(tail (pairs in {k} x))' for k in N]+[f'(filter in (not (% x {k})))' for k in P if k>1]+[f'(filter in (% x {k}))' for k in P if k>1]+[f'(list (* a1 0))' ]
+H+=[f'(mapif in (= x {k}) (- j 1))' for k in P]+[f'(mapif in (= x {k}) j)' for k in P]+[f'(len (filter in (= x {k})))' for k in P]+[f'(maxl (map in (= x {k})))' for k in P]+[f'(filter in (< {k} j))' for k in P if k]+[f'(filter in (not (< {k} j)))' for k in P if k]
+H+=[f'(build in (* n {k}) (nth (+ (% (- j 1) n) 1)))' for k in P if k>1]+[f'(cat (filter in (< {k} j)) (filter in (not (< {k} j))))' for k in P if k]+[f'(head (filter in (= j {k})))' for k in P if k]+[f'(head (filter (sort in) (= j {k})))' for k in P if k>1]+[f'(head (filter (sortdesc in x) (= j {k})))' for k in P if k>1]
+H+=[f'(map in (if (= x {a}) {b} x))' for a in range(0,7) for b in range(0,10) if a!=b]+[f'(minl (map in (not (% x {k}))))' for k in P if k>1]+[f'(filter in (and (< {a} j) (not (< {b} j))))' for a in range(1,5) for b in range(a+1,8)]+[f'(map in (* x (* x x)))','(minl (map in (% x 2)))']
+H=list(dict.fromkeys(h for h in H if h!='(list (= n (sum in)))'))

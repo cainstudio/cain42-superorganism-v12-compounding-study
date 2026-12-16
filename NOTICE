@@ -1,0 +1,2 @@
+data/dev.json and data/sealed.json are derived from data/list_tasks2.json of https://github.com/ellisk42/ec (DreamCoder), commit in data/COMMIT, MIT License (data/LICENSE.ec).
+data/transfer.json: BIG-bench list functions, https://github.com/google/BIG-bench, Apache License 2.0, reformatted.
