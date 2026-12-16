@@ -1,0 +1,47 @@
+lineages 10 sealed tests 15000 distinct 15000
+124470 answers rerun, 36507 distinct, 0 verdict mismatches, 0 that do not fit the visible examples, 0 errors
+REC_g1                       solved  35.83%  wrong  9.05%
+REC_g2                       solved  38.10%  wrong  8.93%
+REC_g3                       solved  39.67%  wrong  9.10%
+REC_g4                       solved  40.24%  wrong  9.13%
+REC_g5                       solved  40.57%  wrong  9.05%
+REC_g6                       solved  41.03%  wrong  9.20%
+REC_g7                       solved  41.47%  wrong  9.25%
+REC_g8                       solved  41.75%  wrong  9.30%
+REC_transfer                 solved  47.12%  wrong  2.36%
+STOP3_g8                     solved  41.69%  wrong  9.27%
+STOP3_transfer               solved  47.00%  wrong  2.40%
+ONCE_g8                      solved  40.69%  wrong  9.13%
+ONCE_transfer                solved  46.32%  wrong  2.44%
+NEVER_g8                     solved  38.59%  wrong  9.24%
+NEVER_transfer               solved  47.92%  wrong  2.04%
+HAND_g8                      solved  43.57%  wrong  9.89%
+HAND_transfer                solved  48.84%  wrong  1.48%
+REC_shuffled_guide           solved  31.13%  wrong 10.17%
+REC_no_guide                 solved  35.83%  wrong  8.16%
+START                        solved  29.91%  wrong 10.28%
+START_transfer               solved  46.00%  wrong  2.00%
+START_plus_practice_compute  solved  43.25%  wrong 17.99%
+P1 REC - ONCE: +1.060 points [+0.762, +1.358] lineages 10 up 0 down, p 0.0020 Holm 0.0059, practice steps 0.922x (worst lineage 0.930x) => SUPPORTED
+P2 REC - STOP3: +0.067 points [-0.174, +0.308] lineages 6 up 2 down, p 0.5781 Holm 0.5781, practice steps 0.982x (worst lineage 0.986x) => NOT SUPPORTED
+P3 REC - NEVER: +3.160 points [+2.439, +3.881] lineages 10 up 0 down, p 0.0020 Holm 0.0059, practice steps 0.602x (worst lineage 0.605x) => SUPPORTED
+headline: helps, then levels off
+secondary
+  REC_g8 - HAND_g8: -1.82 [-2.91, -0.73] 1 up 9 down, p 0.0117
+  REC_g8 - START: +11.85 [+11.44, +12.25] 10 up 0 down, p 0.0020
+  REC_g8 - START_plus_practice_compute: -1.49 [-2.10, -0.89] 0 up 10 down, p 0.0020
+  REC_g8 - REC_shuffled_guide: +10.63 [+10.15, +11.11] 10 up 0 down, p 0.0020
+  REC_g8 - REC_no_guide: +5.92 [+5.39, +6.45] 10 up 0 down, p 0.0020
+  REC_transfer - START_transfer: +1.12 [+0.38, +1.86] 8 up 2 down, p 0.0156
+  REC_transfer - ONCE_transfer: +0.80 [+0.23, +1.37] 8 up 1 down, p 0.0234
+  REC_transfer - HAND_transfer: -1.72 [-2.47, -0.97] 0 up 10 down, p 0.0020
+  REC_g2 - REC_g1: +2.27 [+1.75, +2.79] 10 up 0 down, p 0.0020
+  REC_g3 - REC_g2: +1.57 [+1.14, +2.01] 10 up 0 down, p 0.0020
+  REC_g4 - REC_g3: +0.57 [+0.37, +0.76] 9 up 0 down, p 0.0039
+  REC_g5 - REC_g4: +0.33 [+0.09, +0.56] 8 up 1 down, p 0.0078
+  REC_g6 - REC_g5: +0.47 [+0.22, +0.71] 8 up 1 down, p 0.0078
+  REC_g7 - REC_g6: +0.44 [+0.23, +0.65] 9 up 1 down, p 0.0039
+  REC_g8 - REC_g7: +0.28 [+0.04, +0.52] 8 up 1 down, p 0.0391
+  total steps, practice and test: REC 3.843e+09, START with practice compute 2.976e+09
+  processor seconds {'REC': 166, 'STOP3': 163, 'ONCE': 164, 'NEVER': 146, 'HAND': 148}
+  REC's solved sealed tasks that a single function from its library already solves: 3589 of 6263 (57.3%)

@@ -1,0 +1,75 @@
+1 REC done
+0 REC done
+1 STOP3 done
+0 STOP3 done
+1 ONCE done
+0 ONCE done
+1 NEVER done
+0 NEVER done
+1 HAND done
+0 HAND done
+3 REC done
+2 REC done
+3 STOP3 done
+2 STOP3 done
+3 ONCE done
+2 ONCE done
+2 NEVER done
+3 NEVER done
+2 HAND done
+3 HAND done
+4 REC done
+5 REC done
+5 STOP3 done
+4 STOP3 done
+5 ONCE done
+4 ONCE done
+5 NEVER done
+4 NEVER done
+5 HAND done
+4 HAND done
+7 REC done
+6 REC done
+7 STOP3 done
+6 STOP3 done
+7 ONCE done
+6 ONCE done
+6 NEVER done
+7 NEVER done
+6 HAND done
+7 HAND done
+8 REC done
+9 REC done
+8 STOP3 done
+9 STOP3 done
+8 ONCE done
+9 ONCE done
+8 NEVER done
+9 NEVER done
+8 HAND done
+9 HAND done
+P1_recursive_beats_improved_once +1.06 [+0.76, +1.36] p=0.0020 Holm=0.0059 wins 10/10 bar 1.0 SUPPORTED
+P2_still_compounds_after_generation_3 +0.07 [-0.17, +0.31] p=0.5781 Holm=0.5781 wins 6/10 bar 0.5 NOT SUPPORTED
+P3_recursive_beats_never_improved +3.16 [+2.44, +3.88] p=0.0020 Holm=0.0059 wins 10/10 bar 1.0 SUPPORTED
+   REC_g2 - REC_g1 +2.27 [+1.75, +2.79] wins 10/10
+   REC_g3 - REC_g2 +1.57 [+1.14, +2.01] wins 10/10
+   REC_g4 - REC_g3 +0.57 [+0.37, +0.76] wins 9/10
+   REC_g5 - REC_g4 +0.33 [+0.09, +0.56] wins 8/10
+   REC_g6 - REC_g5 +0.47 [+0.22, +0.71] wins 8/10
+   REC_g7 - REC_g6 +0.44 [+0.23, +0.65] wins 9/10
+   REC_g8 - REC_g7 +0.28 [+0.04, +0.52] wins 8/10
+   REC_g8 - START +11.85 [+11.44, +12.25] wins 10/10
+   REC_g8 - START_plus_practice_compute -1.49 [-2.10, -0.89] wins 0/10
+   REC_g8 - HAND_g8 -1.82 [-2.91, -0.73] wins 1/10
+   REC_transfer - HAND_transfer -1.72 [-2.47, -0.97] wins 0/10
+   REC_g8 - REC_shuffled_guide +10.63 [+10.15, +11.11] wins 10/10
+   REC_g8 - REC_no_guide +5.92 [+5.39, +6.45] wins 10/10
+   REC_transfer - START_transfer +1.12 [+0.38, +1.86] wins 8/10
+   REC_transfer - ONCE_transfer +0.80 [+0.23, +1.37] wins 8/10
+   REC_transfer - NEVER_transfer -0.80 [-1.43, -0.17] wins 0/10
+{'REC_g1': 35.83, 'REC_g2': 38.1, 'REC_g3': 39.67, 'REC_g4': 40.24, 'REC_g5': 40.57, 'REC_g6': 41.03, 'REC_g7': 41.47, 'REC_g8': 41.75, 'REC_transfer': 47.12, 'STOP3_g8': 41.69, 'STOP3_transfer': 47.0, 'ONCE_g8': 40.69, 'ONCE_transfer': 46.32, 'NEVER_g8': 38.59, 'NEVER_transfer': 47.92, 'HAND_g8': 43.57, 'HAND_transfer': 48.84, 'REC_shuffled_guide': 31.13, 'REC_no_guide': 35.83, 'START': 29.91, 'START_transfer': 46.0, 'START_plus_practice_compute': 43.25}
+HEADLINE: helps, then levels off
+CPU seconds, teaching and testing {'REC': 1663, 'STOP3': 1631, 'ONCE': 1639, 'NEVER': 1461, 'HAND': 1483}
+{'REC': 3761.808854, 'STOP3': 3830.3029, 'ONCE': 4080.099522, 'NEVER': 6253.622749, 'HAND': 3281.782329} {'STOP3': True, 'ONCE': True, 'NEVER': True}
+{'REC': {'solved': [302.7, 376.5, 409.4, 412.0, 409.3, 421.7, 423.4, 429.3], 'funcs': [141.2, 202.9, 248.9, 291.5, 324.7, 357.4, 387.2, 416.6]}, 'STOP3': {'solved': [302.7, 376.5, 409.4, 412.0, 402.9, 412.6, 403.7, 413.6], 'funcs': [141.2, 202.9, 248.9, 291.5, 327.1, 364.3, 399.8, 435.5]}, 'ONCE': {'solved': [302.7, 376.5, 383.9, 384.2, 374.0, 381.2, 373.2, 378.1], 'funcs': [141.2, 202.9, 255.6, 310.3, 354.7, 400.9, 441.9, 483.1]}, 'NEVER': {'solved': [302.7, 308.6, 314.5, 312.1, 307.2, 305.0, 304.7, 310.9], 'funcs': [141.2, 228.7, 299.5, 359.4, 409.1, 458.5, 502.2, 544.9]}, 'HAND': {'solved': [378.3, 424.0, 445.2, 446.4, 449.9, 452.1, 461.5, 457.2], 'funcs': [171.6, 247.6, 304.5, 354.8, 397.5, 442.6, 480.5, 521.5]}}
+STUDY DONE
